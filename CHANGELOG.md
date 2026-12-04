@@ -1,5 +1,21 @@
 # Changelog
 
+## [3.7.10](https://github.com/dcyfr-labs/dcyfr-ai/compare/v3.7.9...v3.7.10) (2026-12-04)
+
+
+### Dependencies
+
+* bump @types/node from 26.6.6 to 26.6.11 ([#609](https://github.com/dcyfr-labs/dcyfr-ai/issues/609)) ([8a13454](https://github.com/dcyfr-labs/dcyfr-ai/commit/8a134541865e740e3643ec6ef33df5f6959752bf))
+* bump @upstash/redis from 1.41.0 to 1.41.1 ([#608](https://github.com/dcyfr-labs/dcyfr-ai/issues/608)) ([8193968](https://github.com/dcyfr-labs/dcyfr-ai/commit/8193968983be9b8c63815877d486a35bb8eda4c7))
+* bump @vitest/coverage-v8 from 5.1.1 to 5.1.2 ([#611](https://github.com/dcyfr-labs/dcyfr-ai/issues/611)) ([d0d4dc0](https://github.com/dcyfr-labs/dcyfr-ai/commit/d0d4dc0cf3c22eb93d8b9d6400a617252aa59dbb))
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#621](https://github.com/dcyfr-labs/dcyfr-ai/issues/621)) ([58b1ebe](https://github.com/dcyfr-labs/dcyfr-ai/commit/58b1ebe66a03178281e5e22a482d54ed2d3315bf))
+* bump fastmcp from 4.28.4 to 4.30.0 ([#614](https://github.com/dcyfr-labs/dcyfr-ai/issues/614)) ([d3bd117](https://github.com/dcyfr-labs/dcyfr-ai/commit/d3bd11763d28b7ca73ee290171d9080f9475859a))
+* bump inquirer from 14.3.0 to 14.3.1 ([#615](https://github.com/dcyfr-labs/dcyfr-ai/issues/615)) ([c23538e](https://github.com/dcyfr-labs/dcyfr-ai/commit/c23538efca4245f0482c868e8eb666c71f7144a2))
+* bump minimatch from 11.0.5 to 11.0.10 ([#618](https://github.com/dcyfr-labs/dcyfr-ai/issues/618)) ([70e52f7](https://github.com/dcyfr-labs/dcyfr-ai/commit/70e52f75e56abc44a71b0051111b67e0c50dbc84))
+* bump typescript-eslint from 8.73.0 to 8.74.0 ([#613](https://github.com/dcyfr-labs/dcyfr-ai/issues/613)) ([222c3cb](https://github.com/dcyfr-labs/dcyfr-ai/commit/222c3cb95134c5bec63d14cfaea46b1d3e58e8d3))
+* bump vite from 8.3.8 to 8.4.0 ([#612](https://github.com/dcyfr-labs/dcyfr-ai/issues/612)) ([b18964f](https://github.com/dcyfr-labs/dcyfr-ai/commit/b18964f9fa0ab9a916b11a9cf2bd5b71093d467d))
+* bump vitest from 5.1.1 to 5.1.2 ([#610](https://github.com/dcyfr-labs/dcyfr-ai/issues/610)) ([4a383da](https://github.com/dcyfr-labs/dcyfr-ai/commit/4a383da7e37893d7c33efb000ba2eeb57179f4d0))
+
 ## [3.7.9](https://github.com/dcyfr-labs/dcyfr-ai/compare/v3.7.8...v3.7.9) (2026-11-23)
 
 
