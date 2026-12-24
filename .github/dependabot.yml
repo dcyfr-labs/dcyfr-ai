@@ -67,3 +67,20 @@ updates:
       - "dependabot"
     commit-message:
       prefix: "ci"
+
+  # Security-only entry for the standalone example. The limit of 0 switches
+  # version updates off: the entry only gives Dependabot's security PRs for
+  # this folder the same assignee, labels and commit prefix as the root entry.
+  - package-ecosystem: "npm"
+    assignees:
+      - "dcyfr"
+    directory: "/examples/standalone-nextjs"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 0
+    labels:
+      - "dependencies"
+      - "automated"
+      - "dependabot"
+    commit-message:
+      prefix: "deps"
