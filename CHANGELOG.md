@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.7.11](https://github.com/dcyfr-labs/dcyfr-ai/compare/v3.7.10...v3.7.11) (2026-12-30)
+
+
+### Dependencies
+
+* bump the prod-patch group with 3 updates ([#642](https://github.com/dcyfr-labs/dcyfr-ai/issues/642)) ([782ad98](https://github.com/dcyfr-labs/dcyfr-ai/commit/782ad98f6796c257716209723e44ff54fd454517))
+* bump typescript from 6.0.3 to 7.1.2 ([#643](https://github.com/dcyfr-labs/dcyfr-ai/issues/643)) ([cb0c363](https://github.com/dcyfr-labs/dcyfr-ai/commit/cb0c36381a0e9f60eee8bb823cfbcac393d5690a))
+
 ## [3.7.10](https://github.com/dcyfr-labs/dcyfr-ai/compare/v3.7.9...v3.7.10) (2026-12-24)
 
 
