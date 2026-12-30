@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.7.12](https://github.com/dcyfr-labs/dcyfr-ai/compare/v3.7.11...v3.7.12) (2026-12-30)
+
+
+### Dependencies
+
+* bump minimatch from 11.0.10 to 11.0.31 ([#646](https://github.com/dcyfr-labs/dcyfr-ai/issues/646)) ([4a20dbf](https://github.com/dcyfr-labs/dcyfr-ai/commit/4a20dbf0305bf71caf67b20cfb9da7b3344393b9))
+
 ## [3.7.11](https://github.com/dcyfr-labs/dcyfr-ai/compare/v3.7.10...v3.7.11) (2026-12-30)
 
 
