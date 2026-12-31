@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.7.13](https://github.com/dcyfr-labs/dcyfr-ai/compare/v3.7.12...v3.7.13) (2026-12-31)
+
+
+### Dependencies
+
+* bump glob from 15.0.10 to 15.0.20 ([#651](https://github.com/dcyfr-labs/dcyfr-ai/issues/651)) ([bad9ab2](https://github.com/dcyfr-labs/dcyfr-ai/commit/bad9ab277c1463eca3ad44558f76bbf892f77f29))
+* bump js-yaml from 4.3.2 to 4.3.3 in /examples/standalone-nextjs ([#652](https://github.com/dcyfr-labs/dcyfr-ai/issues/652)) ([b4fb96c](https://github.com/dcyfr-labs/dcyfr-ai/commit/b4fb96c5b791519e07ca87def43afccaa9dcac39))
+* bump the dev-minor-patch group with 3 updates ([#649](https://github.com/dcyfr-labs/dcyfr-ai/issues/649)) ([3264ef0](https://github.com/dcyfr-labs/dcyfr-ai/commit/3264ef06ca05092f9629d5c92cf7b923937c1a14))
+* bump the prod-patch group with 3 updates ([#650](https://github.com/dcyfr-labs/dcyfr-ai/issues/650)) ([bfca50a](https://github.com/dcyfr-labs/dcyfr-ai/commit/bfca50ab46a6961e47d0cf0235941eee3a57bd70))
+
 ## [3.7.12](https://github.com/dcyfr-labs/dcyfr-ai/compare/v3.7.11...v3.7.12) (2026-12-30)
 
 
