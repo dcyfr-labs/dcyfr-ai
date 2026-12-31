@@ -42,6 +42,15 @@ updates:
       - "dependabot"
     commit-message:
       prefix: "deps"
+    # TypeScript majors stay manual. The 7.1.2 bump on 2026-12-30 broke the
+    # type check and the build on main (TS5102: tsconfig option baseUrl has
+    # been removed), and typescript-eslint does not accept TypeScript 7 yet
+    # (its peer range ends below 6.1.0). Lift this when the typescript-eslint
+    # release this repo installs lists 7.x in its typescript peer range and
+    # baseUrl is gone from tsconfig.json.
+    ignore:
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: "github-actions"
     assignees:
@@ -84,3 +93,8 @@ updates:
       - "dependabot"
     commit-message:
       prefix: "deps"
+    # Same TypeScript hold as the root entry, for the day version updates are
+    # switched on here.
+    ignore:
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
