@@ -17,7 +17,14 @@ import type {
 describe('PermissionAttenuationEngine', () => {
   let engine: PermissionAttenuationEngine;
   let parentToken: PermissionToken;
-  
+
+  // Anchor expiries to the current time. The engine rejects an already-expired
+  // parent (see attenuation-engine.ts "Token has expired") before it ever
+  // compares child vs parent, so fixed calendar dates silently rot into
+  // false failures once they elapse. Relative timestamps never expire.
+  const hoursFromNow = (h: number): string =>
+    new Date(Date.now() + h * 60 * 60 * 1000).toISOString();
+
   beforeEach(() => {
     engine = new PermissionAttenuationEngine({ debug: false });
     
@@ -91,8 +98,8 @@ describe('PermissionAttenuationEngine', () => {
     });
     
     it('should inherit parent expiration when not specified', async () => {
-      parentToken.expires_at = '2026-12-31T23:59:59Z';
-      
+      parentToken.expires_at = hoursFromNow(24);
+
       const request: AttenuatePermissionRequest = {
         parent_token_id: parentToken.token_id,
         new_holder: 'agent-child',
@@ -486,13 +493,6 @@ describe('PermissionAttenuationEngine', () => {
   });
   
   describe('expiration validation', () => {
-    // Anchor expiries to the current time. The engine rejects an already-expired
-    // parent (see attenuation-engine.ts "Token has expired") before it ever
-    // compares child vs parent, so fixed calendar dates silently rot into
-    // false failures once they elapse. Relative timestamps never expire.
-    const hoursFromNow = (h: number): string =>
-      new Date(Date.now() + h * 60 * 60 * 1000).toISOString();
-
     it('should accept child expiration before parent', async () => {
       const childExpiry = hoursFromNow(24); // Before parent
       parentToken.expires_at = hoursFromNow(48);
